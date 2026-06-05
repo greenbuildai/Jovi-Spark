@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Spark local data (sovereign store + uploaded images) — never commit user data
+data/
+!data/.gitkeep
+
+# env / secrets
+.env
+
+# logs / scratch
+server.log
+*.log
+
+# screenshots are fine to keep, but ignore stray ones
+docs/spark-dashboard-*.png
+
+# OS
+.DS_Store
+Thumbs.db
